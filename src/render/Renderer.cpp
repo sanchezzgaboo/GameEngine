@@ -22,7 +22,7 @@ void Renderer::renderScene(const Scene& scene, const Camera& camera, const mat4x
 
     for (auto& obj : scene.objects)
     {
-        for (auto& tri : obj.mesh->tris)
+        for (auto tri : obj.mesh.tris)
         {
             
             triangle triProjected, triTranslated, triViewed;

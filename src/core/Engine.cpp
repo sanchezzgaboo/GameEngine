@@ -28,7 +28,7 @@ void Engine::run()
 
         ImGui::SFML::Update(window, elapsedTime);
         renderer->beginFrame();
-        renderer->renderScene(scene, scene.camera);
+        //renderer->renderScene(scene, scene.camera);
         // ----- ImGui starts here -----
         ImGui::Begin("Debug");
         ImGui::End();
