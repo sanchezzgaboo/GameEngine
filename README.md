@@ -25,7 +25,7 @@ For every triangle in the mesh:
 4. The view and projection matrices take it to screen coordinates.
 5. The triangles are sorted by depth and drawn from back to front (painter's algorithm).
 
-The matrix and projection code follows the approach of the 3D engine series by [javidx9](https://github.com/OneLoneCoder/Javidx9).
+After this project I moved to drawing with the GPU, in [OpenGLProject](https://github.com/sanchezzgaboo/OpenGLProject).
 
 ## Controls
 
@@ -40,6 +40,18 @@ It needs `g++`, OpenGL and SFML 3.0.2 at `~/SFML-3.0.2`. Dear ImGui and ImGui-SF
 make
 ./sfml-app-test
 ```
+
+## Credits
+
+The theory and much of the code come from the series "Code-It-Yourself! 3D Graphics Engine" by [javidx9 (OneLoneCoder)](https://github.com/OneLoneCoder/Javidx9), which taught me how 3D graphics work on the CPU:
+
+1. [Triangles and projection](https://youtu.be/ih20l3pJoeU)
+2. [Normals, culling, lighting and object files](https://youtu.be/XgMWc6LumG4)
+3. [Cameras and clipping](https://youtu.be/HXSuNxpCzdM)
+
+The matrix functions, the `.obj` loader and the rendering steps are his, with small changes to use SFML types. `VideoShip.obj` is also from his repository. My work is the port to SFML, the interface, the plane generator and the camera movement with the mouse.
+
+His code is licensed under the GNU GPLv3, so this repository uses the same license. See [LICENSE](LICENSE).
 
 ## Known issues
 
